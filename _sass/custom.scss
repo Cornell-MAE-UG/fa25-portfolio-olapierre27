@@ -208,6 +208,14 @@ main {
   padding-right: 80px;
 }
 
+/* Keep project figures within the content width */
+main img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+}
+
 @media (max-width: 768px) {
   main {
     padding-left: 40px;
@@ -252,3 +260,4 @@ th, td {
   text-align: left; /* Optional: aligns text to the left */
 
 }
+
