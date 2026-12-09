@@ -1,1 +1,7 @@
-
+---
+layout: project
+title: Torque Wrench Design and FEA
+description: Comparing a baseline torque wrench design to an optomized design through FEA
+technologies: Autodesk Fusion and ANSYS Mechanical
+image: 
+---
