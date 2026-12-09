@@ -8,6 +8,7 @@ image:
 
 ## 1. The Baseline Design
 The FEM of the baseline wrench (M42 steel, L = 16 in, h = 0.45 in, b = 0.5 in, T = 600 in-lbf, F = T/L = 37.5 lbf) deflects 11% more than the hand calculation and shows a peak normal stress 2.7 times the beam-theory value.
+
 | Quantity | Hand Calc | FEM | FEM/hand calc |
 |---|---:|---:|---:|
 | Max normal stress (anywhere) | 35.56 ksi | 96.16 ksi | 2.70 |
@@ -34,6 +35,7 @@ The design is a uniform 4340 steel bar, 0.70 in wide and 0.125 in thick, with a 
 ### 2.1 Results
 #### 1. CAD Model
 Key dimensions:
+
 | Feature | Dimension |
 |---|---:|
 | Lever arm, drive axis to load point (L) | 24 in |
@@ -108,6 +110,7 @@ Property Choices I made
 
 ### Weight, cost, recyclability, machinability, corrosion
 The wrench weighs about 0.6 lb and its raw material costs under a dollar. 4340 is recyclable, moderately hard to machine, and needs a protective finish.
+
 | Criterion | Result | Basis |
 |---|---:|---:|
 | Weight | 0.595 lb for the 24 in handle by hand calculation; 0.625 lbm for the full CAD model including the drive and fillet | density 0.2835 lb/in^3 x volume (24 x 0.70 x 0.125 = 2.1 in^3 for the handle) |
