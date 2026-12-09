@@ -79,10 +79,10 @@ The deflection agrees within 3% and exceeds the 1 in requirement. The FEM peak s
 
 Against the safety factors, using the FEM peak stress: yield 218 / 82.0 = 2.66 (needs 2), crack growth 1.54 (needs 2) and fatigue 1.22 (needs 1.5). Because the peak is a local concentration, the nominal stress is what the hand calculation uses; a larger fillet radius at the drive base is the first change I would make to lower the peak.
 
-## Material Selection and Rationale
+### Material Selection and Rationale
 
 I chose 4340 low-alloy steel, oil quenched and tempered at 205 C, because it is the only candidate that allowed a strong, thin handle to pass all three strength limits and still deflect 1 in.
-### Method
+#### Method
 The handle is a cantilever, so deflection is delta = 2 sigma L^2 / (3 E h) for a rectangular section of depth h. For a fixed length and depth, the deflection target forces the working stress to be at least sigma = 3 E h delta / (2 L^2). The stress a material can carry is the smallest of three limits (SF = 2 on yield, SF = 2 on crack growth from a = 0.04 in, SF = 1.5 on fatigue at 1e5 cycles, R = -1):
 -yield: sigma_y / 2
 -crack growth: K_IC / (2 x 1.12 x sqrt(pi x 0.04))
@@ -106,7 +106,7 @@ Property Choices I made
 ![My design hand calc](assets/images/3270_torquewrench_handcalc-21.jpg)
 *Figure 9: Hand calculation of the final design.*
 
-## Weight,cost ,recyclability,machinability,corrosion
+### Weight,cost ,recyclability,machinability,corrosion
 The wrench weighs about 0.6 lb and its raw material costs under a dollar. 4340 is recyclable, moderately hard to machine, and needs a protective finish.
 | Criterion | Result | Basis |
 |---|---:|---:|
