@@ -12,7 +12,9 @@ layout: default
 <p><img src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}" class="project-image" /></p>
 {% endif %}
 
-{{ content }}
+<div class="project-content">
+  {{ content }}
+</div>
 
 <a href="{{ '/projects/' | relative_url }}" class="back-arrow">
     <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
