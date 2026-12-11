@@ -1,13 +1,17 @@
 ---
 layout: project
-title: Don't Drop the Ball: Controlling an Inverted Pendulum
+title: "Don't Drop the Ball: Controlling an Inverted Pendulum"
 description: We modeled, stabilized and verified a motor-driven inverted pendulum with PD and PD+I control, finding that the motor's torque limit, not the gains, sets how far it can recover.
 technologies: MATLAB
-image: 
+image: assets/images/3260/MAE3260_FinalGroupWork_report_p1.jpg
+imagealt: First page of the MAE 3260 final report
 ---
 
- <h2>Report pages</h2>
+<a href="{{ '/projects/' | relative_url }}" class="back-arrow">
+    <i class="bi bi-arrow-left-circle-fill"></i> Back to Projects
+</a>
 
+<h2>Report pages</h2>
 <img src="{{ '/assets/images/3260/MAE3260_FinalGroupWork_report_p1.jpg' | relative_url }}" alt="Page 1 of the MAE 3260 final report" loading="lazy" style="width: 100%; height: auto;">
 <img src="{{ '/assets/images/3260/MAE3260_FinalGroupWork_report_p2.jpg' | relative_url }}" alt="Page 2 of the MAE 3260 final report" loading="lazy" style="width: 100%; height: auto;">
 <img src="{{ '/assets/images/3260/MAE3260_FinalGroupWork_report_p3.jpg' | relative_url }}" alt="Page 3 of the MAE 3260 final report" loading="lazy" style="width: 100%; height: auto;">
