@@ -6,3 +6,8 @@ technologies: MATLAB
 image: 
 ---
 
+<iframe
+  src="{{ 'assets/reports/MAE3260_FinalGroupWork_report (1).pdf' | relative_url }}"
+  width="100%"
+  height="800">
+</iframe>
